@@ -53,9 +53,9 @@ Dynamic-File-Compression-Utility/
 ├── training_samples/
 │
 ├── dictionaries/
-│   ├── dfc_dictionary.dict
-│   └── dfc_dictionary_backup.dict
+│   └── dfc_dictionary.dict
 │
+├── benchmark_report.csv
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -66,22 +66,22 @@ Dynamic-File-Compression-Utility/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mr6975444-design/Dynamic-File-Compression-Utility.git
 ```
 
-Enter the project directory:
+### 2. Enter the project directory
 
 ```bash
 cd Dynamic-File-Compression-Utility
 ```
 
-### 2. Create a virtual environment
+### 3. Create a virtual environment
 
 ```bash
 python3 -m venv venv
 ```
 
-### 3. Activate the virtual environment
+### 4. Activate the virtual environment
 
 For macOS and Linux:
 
@@ -89,7 +89,7 @@ For macOS and Linux:
 source venv/bin/activate
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -101,25 +101,25 @@ DFC supports both CLI operations and an interactive web dashboard.
 
 ### Command-Line Interface
 
-#### Compress a file
+**Compress a file**
 
 ```bash
 python cli.py compress sample.txt --mode auto
 ```
 
-#### Compress using a trained dictionary
+**Compress using a trained dictionary**
 
 ```bash
 python cli.py compress sample.txt --dictionary dictionaries/dfc_dictionary.dict
 ```
 
-#### Decompress a file
+**Decompress a file**
 
 ```bash
 python cli.py decompress sample.txt.zst --output restored.txt
 ```
 
-#### Verify file integrity
+**Verify file integrity**
 
 ```bash
 python cli.py verify sample.txt.zst
@@ -148,7 +148,7 @@ The dashboard provides the following sections:
 - **Benchmark:** Compare compression performance.
 - **Dictionary:** Train and manage Zstandard dictionaries.
 
-### Dictionary Training
+## Dictionary Training
 
 DFC supports training custom Zstandard dictionaries using sample files.
 
@@ -170,7 +170,7 @@ The dashboard displays the dictionary size, training file count, and dictionary 
 
 **Note:** Back up an existing dictionary before replacing it. Dictionary-based decompression requires the matching dictionary to be available.
 
-### Benchmarking
+## Benchmarking
 
 Run a benchmark:
 
@@ -193,13 +193,25 @@ The benchmark evaluates compression modes and reports metrics such as:
 - Compression time.
 - Decompression time.
 
-### Automated Testing
+## Automated Testing
 
 Run the complete test suite:
 
 ```bash
 pytest -v
 ```
+
+The project includes automated tests for:
+
+- Compression and decompression.
+- SHA-256 integrity verification.
+- Empty-file handling.
+- Benchmark execution across compression modes.
+- Dictionary benchmarking.
+- CSV report generation.
+- Output overwrite protection.
+
+The current automated test suite contains 8 tests, all of which have passed.
 
 ## Benchmark Results
 
@@ -213,21 +225,7 @@ In one sample experiment using a repetitive training file:
 | Max | 836 bytes | 88.51% |
 | Auto + Dictionary | 412 bytes | 94.34% |
 
-*Results depend on file content, file size, compression settings, and hardware. These sample results are not representative of all file types.*
-
-## Testing
-
-The project includes automated tests for:
-
-- Compression and decompression.
-- SHA-256 integrity verification.
-- Empty-file handling.
-- Benchmark execution across compression modes.
-- Dictionary benchmarking.
-- CSV report generation.
-- Output overwrite protection.
-
-The current automated test suite contains 8 tests, all of which have passed.
+Results depend on file content, file size, compression settings, and hardware. These sample results are not representative of all file types.
 
 ## Future Improvements
 
@@ -246,3 +244,11 @@ The current automated test suite contains 8 tests, all of which have passed.
 **Interface:** Command-Line Interface and Streamlit Dashboard
 
 **Core Concepts:** Adaptive Compression, File Analysis, Zstandard Dictionary Training, Data Integrity Verification, and Performance Benchmarking.
+
+## About
+
+Python-based adaptive file compression utility with a CLI, Streamlit dashboard, Zstandard dictionary training, and integrity verification.
+
+---
+
+**GitHub Repository:** https://github.com/mr6975444-design/Dynamic-File-Compression-Utility
