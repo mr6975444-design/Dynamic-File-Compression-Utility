@@ -94,7 +94,13 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+## Live Dashboard
 
+The DFC application is deployed on Streamlit Community Cloud.
+
+🚀 **[Open Dynamic File Compression Utility – Live Dashboard](https://dynamic-file-compression-utility-tb6tno95urdjn87qxbe7vm.streamlit.app/)**
+
+Explore file compression, decompression, SHA-256 integrity verification, benchmarking, and dictionary management through the interactive dashboard.
 ## Dashboard Screenshots
 
 ### Dashboard
