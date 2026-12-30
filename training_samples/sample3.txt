@@ -1,0 +1,4 @@
+The Dynamic File Compression project uses Python.
+The utility supports compression and verification.
+File integrity is checked using SHA256.
+Zstandard dictionaries can improve repeated data compression.

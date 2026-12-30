@@ -1,0 +1,4 @@
+Dynamic File Compression Utility
+Compression strategies analyze file content.
+Zstandard provides fast compression and decompression.
+The verification module checks file integrity.

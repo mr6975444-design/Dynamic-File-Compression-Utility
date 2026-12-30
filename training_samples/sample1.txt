@@ -1,0 +1,4 @@
+Dynamic File Compression Utility
+This project compresses and decompresses files.
+The compression utility uses Zstandard technology.
+File verification checks the original content.

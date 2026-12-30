@@ -1,0 +1,5 @@
+zstandard
+brotli
+pytest
+streamlit
+pandas

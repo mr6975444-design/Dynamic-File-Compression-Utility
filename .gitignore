@@ -1,0 +1,32 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+
+# Generated compressed files and manifests
+*.zst
+*.dfc.json
+
+# Restored test files
+*_restored.txt
+cli_restored.txt
+restored_sample.txt
+
+# Local test data
+dashboard_test.txt
+sample.txt
+
+# Dictionary backup
+dictionaries/dfc_dictionary_backup.dict

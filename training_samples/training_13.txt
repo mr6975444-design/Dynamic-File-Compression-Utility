@@ -1,0 +1,330 @@
+
+    Dynamic File Compression Utility
+    File name: records.json
+    File type: text
+    Compression algorithm: zstd
+    Original size: 2200 bytes
+    Compressed size: 1100 bytes
+    Compression ratio: 0.5
+    Verification status: PASSED
+    SHA256 checksum: abc123012000
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: project.log
+    Detected format: csv
+    Selected codec: gzip
+    Input size: 2250
+    Output size: 1120
+    Integrity verification: successful
+    Checksum: abc123012001
+    
+
+    Compression Analysis
+    File: backup.txt
+    Algorithm: lzma
+    Format: json
+    Data size: 2300
+    Result size: 1140
+    Ratio: 0.7
+    Status: completed
+    Hash: abc123012002
+    
+
+    Dynamic File Compression Utility
+    File name: report.txt
+    File type: log
+    Compression algorithm: brotli
+    Original size: 2350 bytes
+    Compressed size: 1160 bytes
+    Compression ratio: 0.8
+    Verification status: PASSED
+    SHA256 checksum: abc123012003
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: document.csv
+    Detected format: text
+    Selected codec: zstd
+    Input size: 2400
+    Output size: 1180
+    Integrity verification: successful
+    Checksum: abc123012004
+    
+
+    Compression Analysis
+    File: records.json
+    Algorithm: gzip
+    Format: csv
+    Data size: 2450
+    Result size: 1200
+    Ratio: 0.5
+    Status: completed
+    Hash: abc123012005
+    
+
+    Dynamic File Compression Utility
+    File name: project.log
+    File type: json
+    Compression algorithm: lzma
+    Original size: 2500 bytes
+    Compressed size: 1220 bytes
+    Compression ratio: 0.6
+    Verification status: PASSED
+    SHA256 checksum: abc123012006
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: backup.txt
+    Detected format: log
+    Selected codec: brotli
+    Input size: 2550
+    Output size: 1240
+    Integrity verification: successful
+    Checksum: abc123012007
+    
+
+    Compression Analysis
+    File: report.txt
+    Algorithm: zstd
+    Format: text
+    Data size: 2600
+    Result size: 1260
+    Ratio: 0.8
+    Status: completed
+    Hash: abc123012008
+    
+
+    Dynamic File Compression Utility
+    File name: document.csv
+    File type: csv
+    Compression algorithm: gzip
+    Original size: 2650 bytes
+    Compressed size: 1280 bytes
+    Compression ratio: 0.9
+    Verification status: PASSED
+    SHA256 checksum: abc123012009
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: records.json
+    Detected format: json
+    Selected codec: lzma
+    Input size: 2700
+    Output size: 1300
+    Integrity verification: successful
+    Checksum: abc123012010
+    
+
+    Compression Analysis
+    File: project.log
+    Algorithm: brotli
+    Format: log
+    Data size: 2750
+    Result size: 1320
+    Ratio: 0.6
+    Status: completed
+    Hash: abc123012011
+    
+
+    Dynamic File Compression Utility
+    File name: backup.txt
+    File type: text
+    Compression algorithm: zstd
+    Original size: 2800 bytes
+    Compressed size: 1340 bytes
+    Compression ratio: 0.7
+    Verification status: PASSED
+    SHA256 checksum: abc123012012
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: report.txt
+    Detected format: csv
+    Selected codec: gzip
+    Input size: 2850
+    Output size: 1360
+    Integrity verification: successful
+    Checksum: abc123012013
+    
+
+    Compression Analysis
+    File: document.csv
+    Algorithm: lzma
+    Format: json
+    Data size: 2900
+    Result size: 1380
+    Ratio: 0.9
+    Status: completed
+    Hash: abc123012014
+    
+
+    Dynamic File Compression Utility
+    File name: records.json
+    File type: log
+    Compression algorithm: brotli
+    Original size: 2950 bytes
+    Compressed size: 1400 bytes
+    Compression ratio: 0.5
+    Verification status: PASSED
+    SHA256 checksum: abc123012015
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: project.log
+    Detected format: text
+    Selected codec: zstd
+    Input size: 3000
+    Output size: 1420
+    Integrity verification: successful
+    Checksum: abc123012016
+    
+
+    Compression Analysis
+    File: backup.txt
+    Algorithm: gzip
+    Format: csv
+    Data size: 3050
+    Result size: 1440
+    Ratio: 0.7
+    Status: completed
+    Hash: abc123012017
+    
+
+    Dynamic File Compression Utility
+    File name: report.txt
+    File type: json
+    Compression algorithm: lzma
+    Original size: 3100 bytes
+    Compressed size: 1460 bytes
+    Compression ratio: 0.8
+    Verification status: PASSED
+    SHA256 checksum: abc123012018
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: document.csv
+    Detected format: log
+    Selected codec: brotli
+    Input size: 3150
+    Output size: 1480
+    Integrity verification: successful
+    Checksum: abc123012019
+    
+
+    Compression Analysis
+    File: records.json
+    Algorithm: zstd
+    Format: text
+    Data size: 3200
+    Result size: 1500
+    Ratio: 0.5
+    Status: completed
+    Hash: abc123012020
+    
+
+    Dynamic File Compression Utility
+    File name: project.log
+    File type: csv
+    Compression algorithm: gzip
+    Original size: 3250 bytes
+    Compressed size: 1520 bytes
+    Compression ratio: 0.6
+    Verification status: PASSED
+    SHA256 checksum: abc123012021
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: backup.txt
+    Detected format: json
+    Selected codec: lzma
+    Input size: 3300
+    Output size: 1540
+    Integrity verification: successful
+    Checksum: abc123012022
+    
+
+    Compression Analysis
+    File: report.txt
+    Algorithm: brotli
+    Format: log
+    Data size: 3350
+    Result size: 1560
+    Ratio: 0.8
+    Status: completed
+    Hash: abc123012023
+    
+
+    Dynamic File Compression Utility
+    File name: document.csv
+    File type: text
+    Compression algorithm: zstd
+    Original size: 3400 bytes
+    Compressed size: 1580 bytes
+    Compression ratio: 0.9
+    Verification status: PASSED
+    SHA256 checksum: abc123012024
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: records.json
+    Detected format: csv
+    Selected codec: gzip
+    Input size: 3450
+    Output size: 1600
+    Integrity verification: successful
+    Checksum: abc123012025
+    
+
+    Compression Analysis
+    File: project.log
+    Algorithm: lzma
+    Format: json
+    Data size: 3500
+    Result size: 1620
+    Ratio: 0.6
+    Status: completed
+    Hash: abc123012026
+    
+
+    Dynamic File Compression Utility
+    File name: backup.txt
+    File type: log
+    Compression algorithm: brotli
+    Original size: 3550 bytes
+    Compressed size: 1640 bytes
+    Compression ratio: 0.7
+    Verification status: PASSED
+    SHA256 checksum: abc123012027
+    
+
+    File Compression Report
+    Project: Dynamic File Compression
+    Input file: report.txt
+    Detected format: text
+    Selected codec: zstd
+    Input size: 3600
+    Output size: 1660
+    Integrity verification: successful
+    Checksum: abc123012028
+    
+
+    Compression Analysis
+    File: document.csv
+    Algorithm: gzip
+    Format: csv
+    Data size: 3650
+    Result size: 1680
+    Ratio: 0.9
+    Status: completed
+    Hash: abc123012029
+    
