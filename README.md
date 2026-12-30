@@ -95,6 +95,20 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Dashboard Screenshots
+
+### Dashboard
+![DFC Dashboard](screenshots/dashboard.png)
+
+### Compress File
+![File Compression](screenshots/compress.png)
+
+### Benchmark
+![Compression Benchmark](screenshots/benchmark.png)
+
+### Dictionary
+![Dictionary Training](screenshots/dictionary.png)
+
 ## Usage
 
 DFC supports both CLI operations and an interactive web dashboard.
